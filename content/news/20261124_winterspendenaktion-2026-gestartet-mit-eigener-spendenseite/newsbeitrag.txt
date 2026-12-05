@@ -1,0 +1,35 @@
+Title: Winterspendenaktion 2026 gestartet – mit eigener Spendenseite
+
+----
+
+Intro: <p>Berlin Tiger hat seine jährliche Winterspendenaktion gestartet – in diesem Jahr erstmals über eine eigene Website statt über eine externe Crowdfunding-Plattform.</p>
+
+----
+
+Text:
+
+Der Grund: Bei vielen Goodies behält eine solche Plattform rund 30 Prozent Gebühren ein. Über die vereinseigene Seite fließt dagegen jeder Betrag, der über die reinen Produktkosten hinausgeht, direkt in die Vereinsarbeit.
+
+Unterstützer:innen wählen auf der Aktionsseite ihren Spendenbetrag und ihre Wunsch-Goodies, überweisen anschließend auf das Vereinskonto und erhalten eine Bestätigung per E-Mail. Als Goodies gibt es in diesem Jahr unter anderem Tiger-Slides, einen Fanschal, einen All-Black-Sweater und eine Tiger-Jacke. Die Spenden kommen direkt den Kindern und Jugendlichen des Vereins zugute und helfen, nachhaltige Vereinsstrukturen zu schaffen.
+
+(link: https://berlintiger-winterspendenaktion.netlify.app/ text: Hier geht's zur Winterspendenaktion! )
+
+----
+
+Date: 2026-11-24 12:00:00
+
+----
+
+Cover: - file://frdcm4ytmocsnkoj
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Uuid: 9mzkhyyleppv5ear
