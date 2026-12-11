@@ -13,7 +13,7 @@ Coaches:
 Schedules:
 
 - 
-  league: Kreisliga
+  league: Bezirksliga
   widgetnumber: "1752826322637"
   widgetid: "321063"
 
@@ -34,6 +34,14 @@ Drawings:
 - file://YLg13wppGfDGF4oW
 - file://l1AnYhfILEaSSGtb
 - file://4EG6UVI0Iv5o11Dq
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
 
 ----
 

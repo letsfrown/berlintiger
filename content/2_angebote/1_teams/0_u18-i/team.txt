@@ -21,7 +21,7 @@ Schedules:
   widgetnumber: "1708509498567"
   widgetid: "313458"
 - 
-  league: Landesliga
+  league: Oberliga
   widgetnumber: "1708509521925"
   widgetid: "318076"
 
@@ -36,6 +36,14 @@ Cover: - file://9araIVMDqecVVnrn
 ----
 
 Drawings: 
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
 
 ----
 

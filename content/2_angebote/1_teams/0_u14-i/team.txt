@@ -21,7 +21,7 @@ Schedules:
   widgetid: "313526"
   embed: ""
 - 
-  league: Bezirksliga
+  league: Landesliga
   widgetnumber: "1752826059383"
   widgetid: "315665"
 
@@ -36,6 +36,14 @@ Cover: - file://Jr55SBUFpk2gCExQ
 ----
 
 Drawings: 
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
 
 ----
 

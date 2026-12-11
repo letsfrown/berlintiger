@@ -16,9 +16,13 @@ Coaches:
 Schedules:
 
 - 
-  league: ""
+  league: Oberliga
   widgetnumber: "1720425411666"
   widgetid: "313623"
+- 
+  league: Bezirksliga
+  widgetnumber: "1796983481625"
+  widgetid: "322849"
 
 ----
 
@@ -37,6 +41,14 @@ Drawings:
 - file://ALUmINOyHKMKpubh
 - file://JhmOzUMge2zT6kDA
 - file://zEslXGiaYOyIVDoP
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
 
 ----
 

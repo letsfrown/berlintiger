@@ -1,0 +1,40 @@
+Title: Tigerchen
+
+----
+
+Coaches:
+
+- 
+  coach: about/members/nima-massarrat-mashhadi
+  position: Head Coach
+- 
+  coach: about/members/katharina-ambrosius
+  position: Head Coach
+
+----
+
+Schedules: 
+
+----
+
+Category: 6-minis
+
+----
+
+Cover: 
+
+----
+
+Drawings: 
+
+----
+
+Metadescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Uuid: m7v53v0n6yf6yyxc
